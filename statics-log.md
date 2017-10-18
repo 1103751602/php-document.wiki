@@ -113,7 +113,7 @@ sign - 签名
 ```code
 {
       "error": 0,      
-      "msg": 'dd',   
+      "msg": '',   
 }
 ```
 
@@ -155,7 +155,7 @@ sign - 签名
 ```code
 {
       "error": 0,      
-      "msg": 'dd',   
+      "msg": '',   
 }
 ```
 
@@ -177,26 +177,19 @@ os  -  操作系统,(ios, android,other),必传
 device - 设备类型,如:OPPO-OPPOR9s,必传
 serial - 设备唯一标识,android传serial,ios传idfa,必传
 idfa - 只需要ios传,android 默认为空
-server_id - 服务器id,选服登录时为必传,其它为空
+server_id - 服务器id,必传
 role_id - 角色id,必传
 ip - ip地址,必传
 sdk_ver - sdk版本号,必传
 is_stats - 是否统计,默认为1
 
 trade_id - cp 订单号,必传
-appgame_order_id - 任玩游戏订单号,必传
+appgame_order_id - 任玩游戏订单号,必传,没有就传trade_id
 currency - 货币单位,人民币为CNY,必传
+amount_in_currency - 商品金额,当前货币单位的计价金额,必传
+amount - 付费金额,为0,以人民币为单位,非人民币需要按当天汇率转换成人民币,必传
 product_name - 产品名称,必传
-amount - 实际付费金额,为0
-amount_in_currency - 商品金额
-payment_agent - 
-payment_method - 支付方式
-balance_amount - 余额
-provider_amount - 渠道金额
-txn_id - 
-sandbox - 是否沙盒数据
-created_at - 创建时间
-
+created_at - 创建时间,必传
 
 t - 当前时间戳,必填
 sign - 签名
@@ -205,9 +198,8 @@ sign - 签名
 返回：
 ```code
 {
-    "tid":0, - 直播id
-    "img":"", - 如果有上传图片,会返回图片的url
-    "error_code": 0
+      "error": "",      
+      "msg": ''
 }
 ```
 
@@ -233,8 +225,8 @@ sign - 签名
 返回：
 ```code
 {
-    "error_code": 0,
-    "msg":""
+      "error": "",      
+      "msg": ''
 }
 ```
 
@@ -262,7 +254,7 @@ sign - 签名
 返回：
 ```code
 {
-    "error_code": 0,
-    "msg":""
+      "error": "",      
+      "msg": ''
 }
 ```
