@@ -215,9 +215,9 @@ upOrders
 ```code
 game_id - 游戏id,必填
 appgame_order_id - 任玩游戏订单id,必填
-completed_at - 完成时间
-canceled_at - 取消时间
-status - 状态, COMPLETE-完成, CANCELED-取消
+completed_at - 完成时间,status为COMPLETE时必传
+canceled_at - 取消时间,status为CANCELED时必传
+status - 状态, COMPLETE-完成, CANCELED-取消,必填
 t - 当前时间戳,必填
 sign - 签名
 ```
