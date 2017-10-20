@@ -37,9 +37,8 @@ md5(md5(urldecode("name=value&time=123456&game_id=game_id")) . "秘钥");
 1. [打开](#1-open)
 2. [注册](#reg)
 3. [登录和选服登录](#login)
-4. [创建订单](#orders)
-5. [更新订单](#upOrders)
-6. [角色等级](#level)
+4. [完成订单](#finishOrders)
+5. [角色等级](#level)
 
 
 <a name="1-open"></a>
@@ -159,12 +158,15 @@ sign - 签名
 }
 ```
 
-<a name="orders"></a>
-## 4. 创建订单
+
+<a name="finishOrders"></a>
+## 4. 完成订单
 
 名称：
 ```code
-orders
+finishOrders
+非任玩官方支付使用此接口
+只需要传成功支付的订单日志,失败和未完成的订单不需要
 ```
 
 参数：
@@ -190,6 +192,7 @@ amount_in_currency - 商品金额,当前货币单位的计价金额,必传
 amount - 付费金额,为0,以人民币为单位,非人民币需要按当天汇率转换成人民币,必传
 product_name - 产品名称,必传
 created_at - 创建时间,必传
+completed_at - 完成时间,必传
 
 t - 当前时间戳,必填
 sign - 签名
@@ -203,35 +206,9 @@ sign - 签名
 }
 ```
 
-<a name="upOrders"></a>
-## 5. 更新订单
-
-名称：
-```code
-upOrders
-```
-
-参数：
-```code
-game_id - 游戏id,必填
-appgame_order_id - 任玩游戏订单id,必填
-completed_at - 完成时间,status为COMPLETE时必传
-canceled_at - 取消时间,status为CANCELED时必传
-status - 状态, COMPLETE-完成, CANCELED-取消,必填
-t - 当前时间戳,必填
-sign - 签名
-```
-
-返回：
-```code
-{
-      "error": "",      
-      "msg": ''
-}
-```
 
 <a name="level"></a>
-## 6. 角色等级
+## 7. 角色等级
 
 名称：
 ```code
