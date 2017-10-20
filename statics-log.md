@@ -231,13 +231,13 @@ level
 参数：
 ```code
 不能为空的参数
-game_id - 游戏id,必填
-channel - 渠道,必填
-account - 账号,必填
-level_num - 等级,必填
-server_id - 服务器id,必填
-role_id - 角色id,必填
-t - 当前时间戳,必填
+game_id - 游戏id
+channel - 渠道
+account - 账号
+level_num - 等级
+server_id - 服务器id
+role_id - 角色id
+t - 当前时间戳
 sign - 签名
 
 可以为空的参数
