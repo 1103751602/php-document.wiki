@@ -50,8 +50,11 @@ open
 ```
 参数：
 ```code
-game_id  -  游戏id,必传
-channel  -  渠道,必传
+不能为空的参数
+game_id  -  游戏id
+channel  -  渠道
+
+
 cps_id  -  子渠道
 os  -  操作系统,(ios, android,other),必传
 device - 设备类型,如:OPPO-OPPOR9s,必传
@@ -208,7 +211,7 @@ sign - 签名
 
 
 <a name="level"></a>
-## 7. 角色等级
+## 5. 角色等级
 
 名称：
 ```code
