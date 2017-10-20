@@ -53,24 +53,23 @@ open
 不能为空的参数
 game_id  -  游戏id
 channel  -  渠道
-
-
-cps_id  -  子渠道
 os  -  操作系统,(ios, android,other),必传
 device - 设备类型,如:OPPO-OPPOR9s,必传
 serial - 设备唯一标识,android传serial,ios传idfa,必传
 idfa - 只需要ios传,android 默认为空
-carrier - 移动运营商,(移动,联通,电信,其它)
-network - 网络(wifi,2G,3G,4G,其它)
 ip - ip地址,必传
-continent - 用户所在大洲(亚洲,北美洲等简写,亚洲为AS)
-country - 国家简写大写字母,如中国为CHN
-region - 省份拼音,首字母大写,如广东(Guangdong)
-city - 城市拼音,首字母大写,如广州(Guangzhou)
 sdk_ver - sdk版本号,必传
 is_stats - 是否统计,默认为1
 t - 当前时间戳,必填
 sign - 签名
+
+cps_id  -  子渠道
+carrier - 移动运营商,(移动,联通,电信,其它)
+network - 网络(wifi,2G,3G,4G,其它)
+continent - 用户所在大洲(亚洲,北美洲等简写,亚洲为AS)
+country - 国家简写大写字母,如中国为CHN
+region - 省份拼音,首字母大写,如广东(Guangdong)
+city - 城市拼音,首字母大写,如广州(Guangzhou)
 ```
 
 返回：
